@@ -2,10 +2,6 @@
 
 A modern, responsive portfolio website built with HTML, CSS, and JavaScript that showcases developer skills and projects in an engaging, interactive format.
 
-## 🌟 Live Demo
-
-[View Live Portfolio](https://ppl-ai-code-interpreter-files.s3.amazonaws.com/web/direct-files/33ff0ff772b3c6bde7e5881a3089280d/b976fd6c-5f81-405e-ad56-686c4b18417c/index.html)
-
 ## 🎯 Problem Statement
 
 Many developers struggle to present their skills and projects in an engaging way. Traditional resumes lack interactivity and visual appeal, making it difficult to stand out in a competitive job market. This project addresses these challenges by creating a dynamic, personalized portfolio website.
